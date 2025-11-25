@@ -1,0 +1,84 @@
+/* === Skills Page (Matching Home & About Palette) === */
+
+.page-skills {
+  padding: 120px 0;
+  /* Darker, Muted Background - Matching Home */
+  background: #1a1a2e;
+  color: #e0e0e0;
+  min-height: 100vh;
+}
+
+/* Title */
+.page-skills h2 {
+  text-align: center;
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 50px;
+  /* Use the main text color */
+  color: #e0e0e0; 
+}
+
+/* Grid Layout */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Skill Card */
+.skill-card {
+  /* Slightly lighter background for the card */
+  background: #2a2a4a;
+  padding: 25px;
+  border-radius: 20px;
+  /* Updated Box Shadow with Orange Accent */
+  box-shadow: 0 8px 25px rgba(255, 153, 0, 0.15);
+  border: 1px solid rgba(255, 153, 0, 0.15);
+  transition: 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+  /* Brighter Orange Shadow on hover */
+  box-shadow: 0 10px 35px rgba(255, 153, 0, 0.25);
+}
+
+/* Skill Header */
+.skill-head {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.skill-name {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* Skill Percentage - Orange Accent Color */
+.skill-level {
+  font-size: 18px;
+  color: #ff9900;
+}
+
+/* Progress Bar */
+.skill-bar {
+  width: 100%;
+  height: 10px;
+  /* Darker background for the empty bar */
+  background: #1a1a2e;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Skill Bar Fill (Orange Gradient) */
+.skill-fill {
+  height: 100%;
+  /* Gradient using the orange accent and a slightly darker complementary color */
+  background: linear-gradient(90deg, #ff9900, #cc7a00);
+  /* Orange Glow on the Fill */
+  box-shadow: 0 0 12px rgba(255, 153, 0, 0.7);
+  border-radius: 10px;
+}

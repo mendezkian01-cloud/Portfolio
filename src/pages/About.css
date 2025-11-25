@@ -1,0 +1,97 @@
+/* === About Page Styling (Matching Home Palette) === */
+
+.about-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 0;
+  /* Darker, Muted Background - Matching Home */
+  background: #1a1a2e;
+  /* Lighter, Muted Text Color - Matching Home */
+  color: #e0e0e0;
+  min-height: 100vh;
+}
+
+/* Wrapper */
+.about-content {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  max-width: 1100px;
+  width: 100%;
+  padding: 20px;
+}
+
+/* === Profile Image with Neon Hexagon Frame === */
+.image-box {
+  position: relative;
+  width: 330px;
+  height: 380px;
+  /* Note: This clip-path creates a tall, narrow hexagon */
+  clip-path: polygon(
+    50% 0%, 93% 25%, 93% 75%,
+    50% 100%, 7% 75%, 7% 25%
+  );
+  /* Accent Color as Frame Background */
+  background: #ff9900;
+  padding: 4px;
+  transition: 0.3s ease;
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  clip-path: inherit;
+}
+
+/* Glow effect (Orange) */
+.image-box:hover {
+  box-shadow: 0 0 25px #ff9900, 0 0 50px #ff9900;
+}
+
+/* Text Area */
+.about-text {
+  max-width: 500px;
+}
+
+.about-text h2 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+/* Highlight Text (Orange) */
+.about-text .highlight {
+  color: #ff9900;
+  font-weight: 700;
+}
+
+.about-text p {
+  line-height: 1.7;
+  font-size: 17px;
+  /* Muted secondary text color */
+  color: #b0b0b0;
+}
+
+/* Button (Primary Style) */
+.about-text button {
+  margin-top: 25px;
+  padding: 12px 25px;
+  /* Solid Orange Background */
+  background: #ff9900;
+  border: none;
+  /* Dark Text for contrast */
+  color: #1a1a2e;
+  font-size: 16px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 600;
+}
+
+.about-text button:hover {
+  /* Slightly darker/richer orange on hover */
+  background: #e68a00;
+  /* Orange Glow Shadow */
+  box-shadow: 0 0 15px #ff9900;
+}

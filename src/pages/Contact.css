@@ -1,0 +1,104 @@
+/* === CONTACT PAGE (Refined to Match Projects Style) === */
+
+.page-contact {
+  padding: 120px 0;
+  /* Darker, Muted Background - Consistent */
+  background: #1a1a2e;
+  color: #e0e0e0;
+  min-height: 100vh;
+}
+
+/* Title */
+.page-contact h2 {
+  text-align: center;
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 35px;
+  color: #e0e0e0;
+}
+
+/* Subtitle */
+.page-contact p {
+  text-align: center;
+  font-size: 18px;
+  opacity: 0.85;
+  margin-bottom: 40px;
+}
+
+/* Links (e.g., email address) - Orange Accent */
+.page-contact a {
+  color: #ff9900;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.page-contact a:hover {
+  text-decoration: underline;
+}
+
+/* === FORM === */
+
+.contact-form {
+  max-width: 750px;
+  margin: 0 auto;
+  /* Darker background for the form container, like project cards */
+  background: #2a2a4a; /* Matches .project-card background */
+  padding: 35px;
+  border-radius: 12px; /* Slightly softer corners like project cards */
+  /* Subtle Orange Border/Shadow - Consistent with project cards */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4); /* Consistent with project cards */
+  border: 1px solid rgba(255, 153, 0, 0.2); /* Consistent with project cards */
+}
+
+.contact-form .row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px 18px;
+  /* Darker input background for better contrast and integration */
+  background: #1a1a2e; /* Matches page background */
+  color: #e0e0e0;
+  /* Subtle border with orange tint */
+  border: 1px solid rgba(255, 153, 0, 0.3); /* Slightly more prominent border */
+  border-radius: 8px; /* Slightly smaller border-radius for inputs */
+  font-size: 16px;
+  outline: none;
+  transition: 0.25s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #ff9900;
+  box-shadow: 0 0 12px rgba(255, 153, 0, 0.6); /* Stronger orange glow on focus */
+}
+
+.contact-form textarea {
+  height: 150px;
+  resize: none;
+}
+
+/* Submit Button - Solid Orange Primary Style (Matching Home btn-primary) */
+.btn-primary {
+  background: #ff9900; /* Solid Orange, no gradient */
+  border: none;
+  padding: 14px 26px;
+  border-radius: 30px; /* Consistent button radius */
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #1a1a2e; /* Dark text for contrast */
+  margin-top: 15px;
+  width: 100%;
+  transition: 0.3s ease;
+  box-shadow: 0 0 12px rgba(255, 153, 0, 0.4); /* Orange shadow */
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 18px rgba(255, 153, 0, 0.7); /* Stronger orange shadow on hover */
+}

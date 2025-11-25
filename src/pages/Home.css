@@ -1,0 +1,146 @@
+/* ==== HOME SECTION MAIN LAYOUT (New Colors) ==== */
+.home-container {
+  /* Darker, Muted Background */
+  background: #1a1a2e;
+  /* Lighter, Muted Text Color */
+  color: #e0e0e0;
+  min-height: 100vh;
+  padding: 80px 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 80px;
+}
+
+
+/* ==== LEFT SIDE TEXT (Minor Adjustments) ==== */
+.home-left h3 {
+  font-size: 22px;
+  opacity: 0.8; /* Slightly more visible */
+}
+
+
+.home-left h1 {
+  font-size: 50px;
+  font-weight: 700;
+  margin: 10px 0;
+}
+
+
+.home-left h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+/* Vibrant Orange Accent Color */
+.highlight {
+  color: #ff9900;
+  text-shadow: 0 0 10px #ff9900;
+}
+
+
+.home-left p {
+  max-width: 430px;
+  opacity: 0.85; /* Better contrast */
+  margin-bottom: 30px;
+}
+
+
+/* ==== SOCIAL ICONS (New Accent Color) ==== */
+.socials {
+  margin-bottom: 25px;
+}
+
+
+.socials a {
+  font-size: 22px;
+  margin-right: 15px;
+  color: #ff9900; /* Orange accent */
+  text-shadow: 0 0 10px #ff9900;
+  transition: 0.3s;
+}
+
+
+.socials a:hover {
+  transform: translateY(-4px);
+  color: #ffbb33; /* Slightly lighter on hover */
+}
+
+
+/* ==== BUTTONS (New Styles and Colors) ==== */
+.buttons {
+  display: flex;
+  gap: 18px;
+}
+
+/* Primary Button - Solid Orange */
+.btn-primary {
+  background: #ff9900; /* Orange accent */
+  padding: 12px 25px;
+  border-radius: 25px;
+  border: none;
+  font-weight: 600;
+  color: #1a1a2e; /* Dark text for contrast */
+  box-shadow: 0 0 12px rgba(255, 153, 0, 0.7);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 18px rgba(255, 153, 0, 1);
+}
+
+/* Outline Button - Orange Border */
+.btn-outline {
+  border: 2px solid #ff9900; /* Orange accent border */
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-weight: 600;
+  color: #ff9900; /* Orange text */
+  background: transparent;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Outline Button Hover - Solid Orange Fill */
+.btn-outline:hover {
+  background: #ff9900; /* Fill with orange */
+  color: #1a1a2e; /* Dark text for contrast */
+  box-shadow: 0 0 18px rgba(255, 153, 0, 1);
+}
+
+
+/* ==== RIGHT SIDE HEX IMAGE (Updated Shadow) ==== */
+.home-right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.hexagon {
+  width: 330px;
+  height: 380px;
+  background: #2a2a4a; /* Muted color behind the image */
+  clip-path: polygon(
+    25% 0%, 75% 0%, 100% 50%,
+    75% 100%, 25% 100%, 0% 50%
+  );
+  padding: 12px;
+  /* Updated Shadow: less bright, more integrated */
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5), inset 0 0 15px rgba(255, 153, 0, 0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.hexagon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  clip-path: inherit;
+  border-radius: 8px; /* Added small border-radius for softer look */
+}
